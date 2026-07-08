@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Replace https://drdhananjayphysio.com with your live domain once hosted -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://drdhananjayphysio.com/index.html</loc><priority>1.0</priority></url>
+  <url><loc>https://drdhananjayphysio.com/about.html</loc><priority>0.8</priority></url>
+  <url><loc>https://drdhananjayphysio.com/services.html</loc><priority>0.8</priority></url>
+  <url><loc>https://drdhananjayphysio.com/conditions.html</loc><priority>0.8</priority></url>
+  <url><loc>https://drdhananjayphysio.com/gallery.html</loc><priority>0.6</priority></url>
+  <url><loc>https://drdhananjayphysio.com/contact.html</loc><priority>0.7</priority></url>
+</urlset>
